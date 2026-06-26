@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Nexo Digital Consulting",
+  "description": "Landing Page de alta conversión para Nexo Digital Consulting, consultora tecnológica de transformación para industrias de misión crítica en Buenos Aires, Argentina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
